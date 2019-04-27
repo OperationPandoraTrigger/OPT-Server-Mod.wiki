@@ -3,7 +3,7 @@ Auf dieser Seite werden alle Skripts, die sich im Ordner`tools/scripts/` befinde
 WIP
 
 | Skript | Beschreibung | Aufruf |
-| ------ | ------------ Raven
+| ------ | ------------ | ------ |
 | buildModAll.bat | Baut alle Mods auf einmal | `buildModAll.bat [dev\|release\|ask] [noPause]` |
 
 | Skript | Beschreibung | Parameter | Plattform | Beispielaufruf |
