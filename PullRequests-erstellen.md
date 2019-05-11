@@ -17,7 +17,7 @@ Wähle als Ziel-Repository (base repository) deinen Fork aus und als Ziel-branch
 ![Create pull request](./images/PR_Erstellen/05_CreatePR.png)
 
 5. Du solltest automatisch auf eine neue Seite umgeleitet werden. Diese Seite zeigt nun die Übersicht des eben erstellten PRs in deinem Fork. Dass es sich um deinen Fork handelt, kannst du anhand des Repositorynames oben links (orange) überprüfen. Wenn das der Fall ist, kannst du auf `Merge pull request` drücken, um den PR zu mergen.
-![Merge pull request](.(images/PR_Erstellen/06_MergePR.png)
+![Merge pull request](./images/PR_Erstellen/06_MergePR.png)
 
 6. Durch einen Klick auf `Confirm merge` bestätigst, du den merge und sorgst dafür, dass alle Änderungen aus dem PR in dein lokales Repository eingepflegt werden.
 ![Confirm merge](./images/PR_Erstellen/07_ConfirmMerge.png)
