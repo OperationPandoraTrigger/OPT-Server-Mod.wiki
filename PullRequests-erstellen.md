@@ -6,7 +6,7 @@ Das beschriebene Vorgehen funktioniert natürlich auch mit jedem anderen Szenari
 ![Besagter Knopf](./images/PR_Erstellen/01_PR.png)
 
 2. Um die Start- und Ziel-branch auswählen zu können (sowie aus welchem repository die entsprechenden branches stammen sollen), musst du auf `compare across forks`klicken.
-![compare across forks Link](./images/PR_erstellen/02_CompareAcrossForks.png)
+![compare across forks Link](./images/PR_Erstellen/02_CompareAcrossForks.png)
 
 3. Nun siehst du links (orange) den Ziel-branch (also in den der PR sie Änderungen einspielen will) und rechts (lila) den branch, aus dem die Änderungen übernommen werden sollen. Zu diesem Zeitpunkt handelt es sich in beiden Fällen um den selben branch, was du aber nun ändern sollst.
 ![Status vor Änderungen](./images/PR_Erstellen/03_SelectTargets.png)
