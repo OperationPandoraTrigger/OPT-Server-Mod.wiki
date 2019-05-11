@@ -14,7 +14,7 @@ Wähle als Ziel-Repository (base repository) deinen Fork aus und als Ziel-branch
 ![Status nach Anpassen](./images/PR_Erstellen/04_SelectedTargets.png)
 
 4. Wenn du mit den Einstellungen zufrieden bist, dann gebe dem PR einen Titel und drücke auf `Create pull request`.
-![Create pull request](./images/PR_Erstellen/05_Create_PR.png)
+![Create pull request](./images/PR_Erstellen/05_CreatePR.png)
 
 5. Du solltest automatisch auf eine neue Seite umgeleitet werden. Diese Seite zeigt nun die Übersicht des eben erstellten PRs in deinem Fork. Dass es sich um deinen Fork handelt, kannst du anhand des Repositorynames oben links (orange) überprüfen. Wenn das der Fall ist, kannst du auf `Merge pull request` drücken, um den PR zu mergen.
 ![Merge pull request](.(images/PR_Erstellen/06_MergePR.png)
