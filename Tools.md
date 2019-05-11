@@ -1,6 +1,11 @@
-Auf dieser Seite werden alle Skripts, die sich im Ordner`tools/scripts/` befinden kurz erklärt.
+## Tools
+Bei den Tools handelt es sich um eine Hand voll Skripten, die das Entwicklen der Mod einfacher machen sollen. Eine genaue Dokumentation _aller_ Skripts ist weiter unten zu finden. Für den Anwender wichtig ist aber nur das Skript `buildModAll.bat`.
+Dieses Skript wird die OPT-Mod, sowie CLib bauen (also eine PBO erstellen) und diese im Ordner `PBOs` speichern. Ausgeführt wird dieses Skript durch einen Doppelklick auf die Batchdatei, woraufhin ein Terminal (schwarzes Textfenster) aufgehen sollte. In diesem wird man gefragt, welche Version von CLib man bauen möchte. Hier am Besten `both` eingeben und mit Enter bestätigen. Für die darauf folgende Abfrage für die OPT-Mod die selbe Prozedur wiederholen.
+Wenn keine Fehlermeldungen auftauchen, dann kann die Konsole mit Enter geschlossen werden.
 
-WIP
+Die fertigen Mod-Ordner liegen dann in `PBOs/release`, bzw. `PBOs/dev` (in der jeweiligen Version natürlich).
+
+### Skripts
 
 | Skript | Beschreibung | Aufruf |
 | ------ | ------------ | ------ |
