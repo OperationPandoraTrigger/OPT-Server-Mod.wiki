@@ -7,50 +7,35 @@ Aktuell existieren einige `ASSERT_IS_XYZ`-Makros, die überprüfen, ob eine übe
 **Wichtig:** Alle Assertions werden nur dann ausgeführt, wenn das `ISDEV`-Makro definiert wurde. Das heißt, dass die Assertions nur in der Entwicklerversion (Dev-Version) der Mod ausgeführt werden.
 Andernfalls können sie aber trotzdem im Code stehen. Sie werden durch den Preprocessor aber durch einen leeren String ersetzt.
 
-| Makro-Name | Argumente | Beschreibung | Besonderheiten |
+| Makro-Name | Argumente | Beschreibung | Bemerkung |
 |----|----|----|----|
-| ASSERT_IS_TYPE |  |  |  |
-| ASSERT_IS_ARRAY |  |  |  |
-| ASSERT_IS_BOOL |  |  |  |
-| ASSERT_IS_CODE |  |  |  |
-| ASSERT_IS_CONFIG |  |  |  |
-| ASSERT_IS_CONTROL |  |  |  |
-| ASSERT_IS_DISPLAY |  |  |  |
-| ASSERT_IS_GROUP |  |  |  |
-| ASSERT_IS_OBJECT |  |  |  |
-| ASSERT_IS_SCALAR |  |  |  |
-| ASSERT_IS_NUMBER |  |  |  |
-| ASSERT_IS_SCRIPT |  |  |  |
-| ASSERT_IS_SIDE |  |  |  |
-| ASSERT_IS_STRING |  |  |  |
-| ASSERT_IS_TEXT |  |  |  |
-| ASSERT_IS_LOCATION |  |  |  |
-| ASSERT_IS_NAMESPACE |  |  |  |
-| ASSERT_IS_NULL |  |  |  |
-| ASSERT_IS_NOT_NULL |  |  |  |
-| ASSERT_IS_TYPE |  |  |  |
-| ASSERT_IS_TYPE |  |  |  |
-| ASSERT_IS_TYPE |  |  |  |
-| ASSERT_IS_TYPE |  |  |  |
-
-ASSERT Funktionen zur Überprüfung von params und _this Daten
-
-* ASSERT_IS_ARRAY    = Array Block 
-* ASSERT_IS_BOOL     = Bool Block
-* ASSERT_IS_CODE     = Code Block
-* ASSERT_IS_CONFIG   = CONFIG Block
-* ASSERT_IS_CONTROL  = Display Control Block
-* ASSERT_IS_DISPLAY  = Display Block
-* ASSERT_IS_GROUP    = Gruppe Block
-* ASSERT_IS_OBJECT   = Objekt Block
-* ASSERT_IS_SCALAR   = 
-* ASSERT_IS_NUMBER   = Zahlen Block
-* ASSERT_IS_SCRIPT   = Script Block
-* ASSERT_IS_SIDE     = Arma Seiten Block
-* ASSERT_IS_STRING   = String Block
-* ASSERT_IS_TEXT     = Text Block
-* ASSERT_IS_LOCATION = Ort Block
-* ASSERT_IS_NAMESPACE= NAMESPACE Block
-
-
-
+| ASSERT_IS_TYPE | `var`,`type` | Überprüft, ob `var` vom selben Datentyp, wie `type` ist | Überprüft wird `var isEqualType type` |
+| ASSERT_IS_ARRAY | `var` | Überprüft, ob `var` vom Type _Array_ ist |  |
+| ASSERT_IS_BOOL | `var` | Überprüft, ob `var` vom Typ _Boolean_ ist |  |
+| ASSERT_IS_CODE | `var` | Überprüft, ob `var` vom Typ _Code_ ist |  |
+| ASSERT_IS_CONFIG | `var` | Überprüft, ob `var` vom Typ _Config_ ist |  |
+| ASSERT_IS_CONTROL | `var` | Überprüft, ob `var` vom Typ _Control_ ist |  |
+| ASSERT_IS_DISPLAY | `var` | Überprüft, ob `var` vom Typ _Display_ ist |  |
+| ASSERT_IS_GROUP | `var` | Überprüft, ob `var` vom Typ _Group_ ist |  |  |
+| ASSERT_IS_OBJECT | `var` | Überprüft, ob `var` vom Typ _Object_ ist |  |
+| ASSERT_IS_SCALAR | `var` | Überprüft, ob `var` vom Typ _Scalar_ ist | Number und Scalar ist das Gleiche |
+| ASSERT_IS_NUMBER | `var` | Überprüft, ob `var` vom Typ _Number_ ist | Number und Scalar ist das Gleiche |
+| ASSERT_IS_SCRIPT | `var` | Überprüft, ob `var` vom Typ _Script_ ist |  |
+| ASSERT_IS_SIDE | `var` | Überprüft, ob `var` vom Typ _Side_ ist |  |
+| ASSERT_IS_STRING | `var` | Überprüft, ob `var` vom Typ _String_ ist |  |
+| ASSERT_IS_TEXT | `var` | Überprüft, ob `var` vom Typ _Text_ ist | "Text" wird auch oft als "Structured Text" bezeichnet |
+| ASSERT_IS_LOCATION | `var` | Überprüft, ob `var` vom Typ _Location_ ist |  |
+| ASSERT_IS_NAMESPACE | `var` | Überprüft, ob `var` vom Typ _Namespace_ ist |  |
+| ASSERT_IS_NULL | `var` | Überprüft, ob `var` vom Typ _Null_ ist | Achtung: NULL != NIL |
+| ASSERT_IS_NOT_NULL | `var` | Überprüft, dass `var` **nicht** vom Typ _Null_ ist |  |
+| ASSERT_IS_NIL | `var` | Überprüft, ob `var` undefiniert ist |  |
+| ASSERT_IS_NOT_NIL | `var` | Überprüft, dass `var` *nicht** undefiniert ist |  |
+| ASSERT_IS_POSITION | `var` | Überprüft, ob `var` vom Typ _Position_ ist | Eine Position ist entweder Position2D oder Position3D |
+| ASSERT_IS_POSITION2D | `var` | Überprüft, ob `var` vom Typ _Position2D_ ist | Position2D == Zahlenarray der Länge zwei |
+| ASSERT_IS_POSITION3D | `var` | Überprüft, ob `var` vom Typ _Position3D_ ist | Position3D == Zahlenarray der Länge drei |
+| ASSERT_IS_INTEGER | `var` | Überprüft, ob `var` ein Integer ist | Integer == Ganzzahl |
+| ASSERT_TRUE | `var` | Überprüft, dass `var` `true` zurück gibt |  |
+| ASSERT_FALSE | `var` | Überprüft, dass `var` `false` zurück gibt |  |
+| ASSERT_ARRAY_LENGTH | `var`,`length` | Überprüft, dass `var` ein Array der Länge `length` ist | Das Testen auf mehrere Längen ist hiermit nicht möglich |
+| ASSERT_ALIVE | `var` | Überprüft, ob `alive var` `true` zurück gibt | Kann nur auf Objekte angewendet werden |
+| ASSERT_DEAD | `var` | Überprüft, ob `alive var` `false` zurück gibt | Kann nur auf Objekte angewendet werden |
