@@ -1,3 +1,19 @@
+# Variablen und Funktion
+Für das Definieren/Benutzen von Variablen und Funktionen gibt es die folgenden Makros
+
+
+| Makro-Name | Argumente | Beschreibung | Preprocessed Format | Bemerkung |
+|----|----|----|----|----|
+| GVAR | `name` | Baut den Namen einer globalen Variable zusammen | &lt;ModName&gt;\_&lt;ModulName&gt;\_&lt;name&gt; |  |
+| DFUNC | `name` | Baut den Namen einer Funktion zusammen |  &lt;ModName&gt;\_&lt;ModuleName&gt;\_fnc\_&lt;name&gt; |  |
+| FUNC | `name` | Baut den Namen einer Funktion zusammen und führt ggf. einen check aus, ob diese Funktion existiert |  &lt;ModName&gt;\_&lt;ModuleName&gt;\_fnc\_&lt;name&gt; | Der Check (aktiviert in der Dev-Version) führt zu Fehlern, wenn man versucht, via `FUNC` variablen zuzuweisen |
+| CFUNC | `name` | Baut den Namen einer CLib-API-Funktion zusammen (führt Checks aus) | CLib\_fnc\_&lt;name&gt; |  Bezüglich Checks gilt das bereits Gesagte |
+| OFUNC | `name` | Baut den Namen einer OPT-API-Funktion zusammen (führt Checks aus) | OPT\_fnc\_&lt;name&gt; |  Bezüglich Checks gilt das bereits Gesagte |
+
+Für jedes dieser Makros gibt es noch eine "Q-Variante" (z.B. `QGVAR`, die das selbe macht, aber das Ergebnis als String zurückliefert (also in Anführungszeichen verpackt)). Das ist für Operationen mit `setVariable`, etc. sehr nützlich.
+
+**Wichtig:** Um inline-Funktionen zu definieren, darf **ausschließlich** das `DFUNC`-Makro verwendet werden. 
+
 # Assertions
 Für eine detaillierte Beschreibung, was es mit dem Konzept der `Assertions` auf sich hat, siehe https://de.wikipedia.org/wiki/Assertion_(Informatik).
 Kurz gesagt, lassen sich damit einige Checks in den Code einbauen, die einen Fehler loggen, wenn sie fehlschlagen. DIes kann dabei helfen die Ursache für irgendwelche Bugs zu finden oder überhaupt frühzeitig zu erkennen, dass etwas nicht so läuft, wie es sollte.
@@ -39,3 +55,14 @@ Andernfalls können sie aber trotzdem im Code stehen. Sie werden durch den Prepr
 | ASSERT_ARRAY_LENGTH | `var`,`length` | Überprüft, dass `var` ein Array der Länge `length` ist | Das Testen auf mehrere Längen ist hiermit nicht möglich |
 | ASSERT_ALIVE | `var` | Überprüft, ob `alive var` `true` zurück gibt | Kann nur auf Objekte angewendet werden |
 | ASSERT_DEAD | `var` | Überprüft, ob `alive var` `false` zurück gibt | Kann nur auf Objekte angewendet werden |
+
+Benutzt werden könnte das Beispielsweise in diesem Kontext:
+```sqf
+params ["_myString", "_myNumber", "_myObject"];
+ASSERT_IS_STRING(_myString);
+ASSERT_IS_NUMBER(_myNumber);
+ASSERT_IS_OBJECT(_myObject);
+```
+
+### Vorteil gegenüber dem TypenCheck von `params`
+Auch via `params` lassen sich direkt beim Zuweisen der Variablen deren Typ überprüfen. Der Nachteil gegenüber der Assert-Method ist jedoch, dass diese Prüfung dann zwangsläufig immer den entsprechenden OVerhead mit sich bringt, wohingegen die Makro-Variante "abschaltbar" ist, sodass der gesamte Overhead verschwunden ist.
