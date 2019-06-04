@@ -65,4 +65,4 @@ ASSERT_IS_OBJECT(_myObject);
 ```
 
 ### Vorteil gegenüber dem TypenCheck von `params`
-Auch via `params` lassen sich direkt beim Zuweisen der Variablen deren Typ überprüfen. Der Nachteil gegenüber der Assert-Method ist jedoch, dass diese Prüfung dann zwangsläufig immer den entsprechenden OVerhead mit sich bringt, wohingegen die Makro-Variante "abschaltbar" ist, sodass der gesamte Overhead verschwunden ist.
+Auch via `params` lassen sich direkt beim Zuweisen der Variablen deren Typ überprüfen. Der Nachteil gegenüber der Assert-Methode ist jedoch, dass diese Prüfung dann zwangsläufig immer den entsprechenden Overhead mit sich bringt, wohingegen die Makro-Variante "abschaltbar" ist, sodass der gesamte Overhead verschwunden ist.
