@@ -1,5 +1,7 @@
 # Anleitung
 
+Eine Auflistung und Beschreibung aller Spielkomponenten in OPT, die von Vanilla abweichen.
+
 - [Reparatur](https://github.com/OperationPandoraTrigger/OPT-Server-Mod/wiki/Anleitung/_edit#reparatur)
 - [GPS](https://github.com/OperationPandoraTrigger/OPT-Server-Mod/wiki/Anleitung/_edit#gps)
 
