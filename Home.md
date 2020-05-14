@@ -5,7 +5,7 @@
 
 
 ## For Contributors
-
+* [Anleitung für Contributor](https://github.com/OperationPandoraTrigger/OPT-Server-Mod/wiki/Anleitung-für-Contributor)
 * [CLib-Missionen](https://github.com/OperationPandoraTrigger/OPT-Mod/wiki/CLib-Missionen)
 * [PullRequests erstellen/mergen](https://github.com/OperationPandoraTrigger/OPT-Mod/wiki/PullRequests-erstellen-und-mergen)
 * [Tools updaten](https://github.com/OperationPandoraTrigger/OPT-Mod/wiki/PullRequests-erstellen-und-mergen)
